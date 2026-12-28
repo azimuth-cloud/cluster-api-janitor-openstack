@@ -17,7 +17,7 @@ httpx==0.29.0
 idna==3.22
 iso8601==2.1.0
 jsonpatch==1.49
-jsonpointer==3.12
+jsonpointer==3.13
 kopf==1.45.2
 multidict==7.3.0
 propcache==0.5.4
